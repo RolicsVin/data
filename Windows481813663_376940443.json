@@ -1,0 +1,26 @@
+{
+	"graphic": {
+		"fullscreen": true,
+		"particle_quality": 0,
+		"resolution_height": 1200,
+		"resolution_width": 1920,
+		"shaders_quality": 0,
+		"vsync": true
+	},
+	"hardware": {
+		"cpu_name": "13th Gen Intel(R) Core(TM) i7-13650HX",
+		"gpu_driver": "opengl3",
+		"gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+		"os_architecture": null,
+		"os_name": "Windows",
+		"ram_mb": 16944848896,
+		"screen_height": 1200,
+		"screen_width": 1920,
+		"vram_mb": null
+	},
+	"perfomance": {
+		"fps_average": 161.316666666667,
+		"fps_max": 166.0,
+		"fps_min": 4.0
+	}
+}
